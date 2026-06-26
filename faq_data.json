@@ -1,0 +1,38 @@
+[
+    {
+        "question": "What is your name?",
+        "answer": "I am an NLP FAQ Chatbot."
+    },
+    {
+        "question": "How to login",
+        "answer": "Enter your email and password to login."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language."
+    },
+    {
+        "question": "How to register account",
+        "answer": "Click on Sign Up and fill in your details."
+    },
+        {
+        "question": "How to contact support",
+        "answer": "Email us at support@example.com."
+    },
+    {
+        "question": "How to reset password",
+        "answer": "Go to settings → Click Reset Password → Follow the instructions."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "NLP stands for Natural Language Processing."
+    },
+    {
+        "question": "What is Flask?",
+        "answer": "Flask is a lightweight Python web framework."
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Python was developed by Guido van Rossum."
+    }
+]
